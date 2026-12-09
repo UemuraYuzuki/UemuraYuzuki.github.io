@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="上村柚月のデザインポートフォリオ。グラフィック、映像、3DCGの制作作品を紹介します。">
+  <meta name="theme-color" content="#fff9f6">
+  <title>上村柚月 | Design Portfolio</title>
+  <link rel="icon" href="./flower.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#works">作品一覧へスキップ</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><img src="./flower.svg" alt="" width="28" height="28"><span>Yuzuki Uemura</span></a>
+      <nav aria-label="メインメニュー"><a href="#works">Works</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow hero-kicker"><span aria-hidden="true">✦</span> MOTION · GRAPHIC · 3DCG</p>
+          <h1 id="hero-title">Design<br><em>Portfolio<span>.</span></em></h1>
+          <div class="byline"><span class="line" aria-hidden="true"></span> 上村 柚月 <span lang="en">/ Yuzuki Uemura</span></div>
+          <p class="intro-copy">街の風景や、言葉のかたちを、映像に。<br>上村柚月の映像・グラフィック・3DCG作品をまとめました。</p>
+          <a class="primary" href="#works" data-category="motion">映像作品を見る <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="collage" aria-hidden="true">
+          <div class="collage-mat"></div>
+          <figure class="snapshot snapshot-back"><img src="./assets/character.webp" alt=""><figcaption>02 / CHARACTER DESIGN</figcaption></figure>
+          <figure class="snapshot snapshot-front"><img src="./assets/postcard.webp" alt=""><figcaption>01 / VISUAL DESIGN</figcaption></figure>
+          <div class="collage-tape"></div>
+          <svg class="motion-doodle" viewBox="0 0 90 62" fill="none"><path d="M7 46C26 52 45 48 48 34c3-12-16-16-18-4-2 11 24 16 49-17m-17 0 18-2-2 17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="bow" viewBox="0 0 154 114" fill="none"><path d="M78 49C57 42 26 43 14 29 1 13 19 5 31 11c14 8 37 25 47 38Zm0 0c16-9 37-33 51-35 14-3 21 11 10 24-9 11-45 14-61 11Z" fill="#f3a8c4" stroke="#a9466c" stroke-width="2.4"/><path d="M78 49C64 68 52 90 27 101l19 4c18-13 28-29 33-48 11 22 16 38 41 51l14-10c-27-10-40-29-53-49Z" fill="#ee91b4" stroke="#a9466c" stroke-width="2.4" stroke-linejoin="round"/><ellipse cx="79" cy="49" rx="9" ry="8" fill="#f6bfd3" stroke="#a9466c" stroke-width="2.4"/></svg>
+          <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span><span class="sparkle sparkle-three">✦</span>
+          <div class="mascot"><img src="./assets/mascot.webp" alt=""></div>
+          <svg class="heart-sticker" viewBox="0 0 84 80" fill="none"><path d="M43 69C22 55 7 43 7 28c0-18 24-24 35-7 11-17 35-11 35 7 0 15-15 27-34 41Z" fill="#fff9f6" stroke="#fff9f6" stroke-width="11" stroke-linejoin="round"/><path d="M43 69C22 55 7 43 7 28c0-18 24-24 35-7 11-17 35-11 35 7 0 15-15 27-34 41Z" fill="#fdebc8" stroke="#a9466c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="4 4"/><path d="M27 30h.1m30 0h.1M34 41c4 6 12 6 16 0" stroke="#873553" stroke-width="3" stroke-linecap="round"/></svg>
+          <span class="collage-caption">Little things, big feelings.</span>
+        </div>
+      </div>
+    </section>
+    <section class="wrap works" id="works" aria-labelledby="works-title">
+      <div class="section-heading">
+        <p class="eyebrow section-kicker"><span aria-hidden="true">✦</span> SELECTED PROJECTS <span aria-hidden="true">✦</span></p>
+        <h2 id="works-title">Works</h2>
+        <p class="section-subtitle">制作作品</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="作品ジャンル"></div>
+      <div id="work-panel" role="tabpanel" tabindex="0">
+        <p class="work-count" role="status"></p>
+        <div class="work-grid"></div>
+      </div>
+      <p class="script-note">作品一覧を表示するには、JavaScriptを有効にしてください。</p>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-heading"><div><p class="eyebrow"><span aria-hidden="true">✦</span> ABOUT ME</p><h2 id="about-title">About</h2></div>
+          <svg class="about-doodle" viewBox="0 0 144 116" fill="none" aria-hidden="true">
+            <path d="M32 26 109 11l16 83-77 15z" fill="#fdebc8" stroke="#a9466c" stroke-width="2"/>
+            <path d="m19 19 76 13-14 79L5 98z" fill="#fff9f6" stroke="#a9466c" stroke-width="2"/>
+            <path d="m18 24 15 3M14 39l15 3M11 54l15 3M9 69l15 3M6 84l15 3" stroke="#a9466c" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M53 56c-12-15-26 6-11 12-9 10 6 21 13 10 9 9 22-3 14-12 14-11-6-25-16-10Z" fill="#f6bfd3" stroke="#a9466c" stroke-width="2"/><circle cx="55" cy="66" r="5" fill="#fdebc8"/>
+            <path d="m104 84 23-47 8 4-23 47-9 7z" fill="#ee91b4" stroke="#a9466c" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M121 13v13m-6-6h12M7 4v13m-6-7h12" stroke="#a9466c" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div><h3>上村 柚月 <span>/ Yuzuki Uemura</span></h3><p>グラフィックデザインやモーショングラフィックス、3DCGを制作しています。イラストや文字、色、動きを使い、作品ごとにテーマに合った表現を探っています。</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Yuzuki Uemura <span aria-hidden="true">✿</span> Design Portfolio</span><a href="#top">ページトップへ ↑</a></footer>
+  <dialog id="project-dialog" aria-labelledby="project-title"></dialog>
+</body>
+</html>
